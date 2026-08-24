@@ -15,6 +15,18 @@
 
 const REVISTAS = [
   {
+    titulo: "A Teoria da Relatividade: Uma viagem pelo espaço - tempo",
+    area: "fisica",
+    areaNome: "Física",
+    volume: "Especial",
+    arquivo: "pdfs/TeoriaDaRelatividade.pdf",
+    descricao: "Descubra a Teoria da Relatividade de um jeito simples, visual e divertido! Nesta edição especial do Ciência em Quadrinhos, acompanhe Albert Einstein e Lia em uma viagem pelo espaço-tempo. Entenda relatividade especial e geral, dilatação do tempo, velocidade da luz, E = mc², gravidade, buracos negros, ondas gravitacionais e GPS com explicações acessíveis e ilustrações em xilogravura. Uma aventura para aprender, questionar, imaginar e enxergar o Universo com outros olhos. 👇 Clique abaixo e leia a revista completa. Venha e descubra!",
+    icone: "",
+    cor1: "#1266c0",
+    cor2: "#092d69",
+    capa: "assets/RelatividadeRestritia.png"
+  },
+  {
     titulo: "Lagarto - História e Cultura",
     area: "historia",
     areaNome: "História",
