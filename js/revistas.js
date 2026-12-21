@@ -38,6 +38,19 @@ const REVISTAS = [
     cor2: "#092d69",
     capa: "assets/LagaartoCol1.png"
   },
+  {
+    titulo: "Série Pensadores de Lagarto",
+    area: "historia",
+    areaNome: "História",
+    volume: "Volume 01",
+    arquivo: "pdfs/Laudelino_Freire.pdf",
+    descricao: "Série Pensadores de Lagarto – Vol. 01: Embarque em uma viagem pela vida e pelo legado de um dos maiores intelectuais do Brasil! Em quadrinhos com estética inspirada na xilogravura e no cordel, acompanhe a trajetória de Laudelino de Oliveira Freire, desde sua infância em Lagarto até a conquista da Cadeira 10 da Academia Brasileira de Letras e a criação do Grande e Novíssimo Dicionário da Língua Portuguesa. Uma leitura educativa e divertida, com atividades interativas. 👇 Clique abaixo e leia agora!!",
+    icone: "",
+    cor1: "#1266c0",
+    cor2: "#092d69",
+    capa: "assets/capaLaudelino.png"
+  }
+  ,
    {
     titulo: "RPPNs — Dona Benta e Seu Cabloco",
     area: "ambiente",
