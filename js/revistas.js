@@ -80,7 +80,7 @@ const REVISTAS = [
     area: "fisica",
     areaNome: "Física",
     volume: "Volume 2",
-    arquivo: "pdfs/Isaac_Newton_Volume_2.pdf",
+    arquivo: "pdfs/Isaac_Newton_Volume_2_Digita.pdf",
     descricao: "Dando continuidade à incrível Coleção História da Matemática e da Ciência, prepare-se para viajar no tempo e explorar a mente de um dos maiores gênios que a humanidade já conheceu. Nesta edição especial, acompanhe a trajetória de Isaac Newton, o cientista que revolucionou a nossa compreensão do cosmos.",
     icone: "⚛",
     cor1: "#58b73b",
