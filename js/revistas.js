@@ -43,7 +43,7 @@ const REVISTAS = [
     area: "historia",
     areaNome: "História",
     volume: "Volume 01",
-    arquivo: "pdfs/Laudelino_Freire.pdf",
+    arquivo: "pdfs/Pensadores_de_Lagarto_Vol_1_Laudelino_Freire_Digital.pdf",
     descricao: "Série Pensadores de Lagarto – Vol. 01: Embarque em uma viagem pela vida e pelo legado de um dos maiores intelectuais do Brasil! Em quadrinhos com estética inspirada na xilogravura e no cordel, acompanhe a trajetória de Laudelino de Oliveira Freire, desde sua infância em Lagarto até a conquista da Cadeira 10 da Academia Brasileira de Letras e a criação do Grande e Novíssimo Dicionário da Língua Portuguesa. Uma leitura educativa e divertida, com atividades interativas. 👇 Clique abaixo e leia agora!!",
     icone: "",
     cor1: "#1266c0",
@@ -51,18 +51,7 @@ const REVISTAS = [
     capa: "assets/capaLaudelino.png"
   }
   ,
-   {
-    titulo: "RPPNs — Dona Benta e Seu Cabloco",
-    area: "ambiente",
-    areaNome: "Meio Ambiente",
-    volume: "Especial 01",
-    arquivo: "pdfs/DonaBentaeSeuCabloco.pdf",
-    descricao: "🌿 Uma aventura pela natureza, pelo conhecimento e pela conservação! Conheça a RPPN Lagoa Encantada do Morro da Lucrécia em uma jornada ilustrada que revela suas lagoas, dunas, vegetação, biodiversidade e trilhas naturais. Uma revista em mangá que une educação ambiental, turismo consciente e preservação, mostrando que conhecer a natureza é o primeiro passo para valorizá-la e protegê-la. Conhecer. Sentir. Valorizar. Proteger. 👇 Clique abaixo e leia a revista completa.",
-    icone: "",
-    cor1: "#1266c0",
-    cor2: "#092d69",
-    capa: "assets/DonaBentaeSeuCabloco.png"
-  },
+   
     {
     titulo: "Pitágoras - A aventura dos números",
     area: "matematica",
@@ -134,5 +123,17 @@ const REVISTAS = [
     cor1: "#1477bc",
     cor2: "#0c3d74",
     capa: "assets/Euclides.png"
+  },
+  {
+    titulo: "RPPNs — Dona Benta e Seu Cabloco",
+    area: "ambiente",
+    areaNome: "Meio Ambiente",
+    volume: "Especial 01",
+    arquivo: "pdfs/DonaBentaeSeuCabloco.pdf",
+    descricao: "🌿 Uma aventura pela natureza, pelo conhecimento e pela conservação! Conheça a RPPN Lagoa Encantada do Morro da Lucrécia em uma jornada ilustrada que revela suas lagoas, dunas, vegetação, biodiversidade e trilhas naturais. Uma revista em mangá que une educação ambiental, turismo consciente e preservação, mostrando que conhecer a natureza é o primeiro passo para valorizá-la e protegê-la. Conhecer. Sentir. Valorizar. Proteger. 👇 Clique abaixo e leia a revista completa.",
+    icone: "",
+    cor1: "#1266c0",
+    cor2: "#092d69",
+    capa: "assets/DonaBentaeSeuCabloco.png"
   }
 ];
