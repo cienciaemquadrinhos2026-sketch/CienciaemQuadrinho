@@ -60,7 +60,7 @@ const REVISTAS = [
     arquivo: "pdfs/RavistaPitagoras.pdf",
     descricao: "Mergulhe na Coleção História da Matemática, uma série de revistas em mangá que transforma o aprendizado em uma jornada visual, histórica e divertida. Na Edição 1, conheça a fascinante trajetória de Pitágoras: O jovem sábio em busca do conhecimento.",
     icone: "",
-    cor1: "#1266c0",
+    cor1: "#f7fbff",
     cor2: "#092d69",
     capa: "assets/Pitagoras.png"
   },
