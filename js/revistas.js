@@ -14,44 +14,8 @@
 */
 
 const REVISTAS = [
-  {
-    titulo: "A Teoria da Relatividade: Uma viagem pelo espaço - tempo",
-    area: "fisica",
-    areaNome: "Física",
-    volume: "Especial",
-    arquivo: "pdfs/TeoriaDaRelatividade.pdf",
-    descricao: "Descubra a Teoria da Relatividade de um jeito simples, visual e divertido! Nesta edição especial do Ciência em Quadrinhos, acompanhe Albert Einstein e Lia em uma viagem pelo espaço-tempo. Entenda relatividade especial e geral, dilatação do tempo, velocidade da luz, E = mc², gravidade, buracos negros, ondas gravitacionais e GPS com explicações acessíveis e ilustrações em xilogravura. Uma aventura para aprender, questionar, imaginar e enxergar o Universo com outros olhos. 👇 Clique abaixo e leia a revista completa. Venha e descubra!",
-    icone: "",
-    cor1: "#1266c0",
-    cor2: "#092d69",
-    capa: "assets/RelatividadeRestritia.png"
-  },
-  {
-    titulo: "Lagarto - História e Cultura",
-    area: "historia",
-    areaNome: "História",
-    volume: "Especial 01",
-    arquivo: "pdfs/Lagarto_Hitória_e_Cultura_em_Quadrinhos.pdf",
-    descricao: "Lagarto: História e Cultura em Quadrinho: Embarque em uma viagem pelas histórias, tradições e memórias de Lagarto! Nesta edição especial, os quadrinhos ganham vida para apresentar o patrimônio, a cultura popular, os personagens históricos, a literatura, as festas, os sabores e os lugares que fazem de Lagarto uma cidade tão especial. Uma experiência educativa e divertida para conhecer, valorizar e preservar as nossas raízes. Conheça Lagarto. Conheça nossa história. Valorize nossa cultura. 👇 Clique abaixo e leia a revista completa.",
-    icone: "",
-    cor1: "#1266c0",
-    cor2: "#092d69",
-    capa: "assets/LagaartoCol1.png"
-  },
-  {
-    titulo: "Série Pensadores de Lagarto",
-    area: "historia",
-    areaNome: "História",
-    volume: "Volume 01",
-    arquivo: "pdfs/Pensadores_de_Lagarto_Vol_1_Laudelino_Freire_Digital.pdf",
-    descricao: "Série Pensadores de Lagarto – Vol. 01: Embarque em uma viagem pela vida e pelo legado de um dos maiores intelectuais do Brasil! Em quadrinhos com estética inspirada na xilogravura e no cordel, acompanhe a trajetória de Laudelino de Oliveira Freire, desde sua infância em Lagarto até a conquista da Cadeira 10 da Academia Brasileira de Letras e a criação do Grande e Novíssimo Dicionário da Língua Portuguesa. Uma leitura educativa e divertida, com atividades interativas. 👇 Clique abaixo e leia agora!!",
-    icone: "",
-    cor1: "#1266c0",
-    cor2: "#092d69",
-    capa: "assets/capaLaudelino.png"
-  }
-  ,
-   
+
+  
     {
     titulo: "Pitágoras - A aventura dos números",
     area: "matematica",
@@ -123,6 +87,42 @@ const REVISTAS = [
     cor1: "#1477bc",
     cor2: "#0c3d74",
     capa: "assets/Euclides.png"
+  },
+   {
+    titulo: "Lagarto - História e Cultura",
+    area: "historia",
+    areaNome: "História",
+    volume: "Especial 01",
+    arquivo: "pdfs/Lagarto_Hitória_e_Cultura_em_Quadrinhos.pdf",
+    descricao: "Lagarto: História e Cultura em Quadrinho: Embarque em uma viagem pelas histórias, tradições e memórias de Lagarto! Nesta edição especial, os quadrinhos ganham vida para apresentar o patrimônio, a cultura popular, os personagens históricos, a literatura, as festas, os sabores e os lugares que fazem de Lagarto uma cidade tão especial. Uma experiência educativa e divertida para conhecer, valorizar e preservar as nossas raízes. Conheça Lagarto. Conheça nossa história. Valorize nossa cultura. 👇 Clique abaixo e leia a revista completa.",
+    icone: "",
+    cor1: "#1266c0",
+    cor2: "#092d69",
+    capa: "assets/LagaartoCol1.png"
+  },
+  {
+    titulo: "Série Pensadores de Lagarto",
+    area: "historia",
+    areaNome: "História",
+    volume: "Volume 01",
+    arquivo: "pdfs/Pensadores_de_Lagarto_Vol_1_Laudelino_Freire_Digital.pdf",
+    descricao: "Série Pensadores de Lagarto – Vol. 01: Embarque em uma viagem pela vida e pelo legado de um dos maiores intelectuais do Brasil! Em quadrinhos com estética inspirada na xilogravura e no cordel, acompanhe a trajetória de Laudelino de Oliveira Freire, desde sua infância em Lagarto até a conquista da Cadeira 10 da Academia Brasileira de Letras e a criação do Grande e Novíssimo Dicionário da Língua Portuguesa. Uma leitura educativa e divertida, com atividades interativas. 👇 Clique abaixo e leia agora!!",
+    icone: "",
+    cor1: "#1266c0",
+    cor2: "#092d69",
+    capa: "assets/capaLaudelino.png"
+  } 
+  , {
+    titulo: "A Teoria da Relatividade: Uma viagem pelo espaço - tempo",
+    area: "fisica",
+    areaNome: "Física",
+    volume: "Especial",
+    arquivo: "pdfs/TeoriaDaRelatividade.pdf",
+    descricao: "Descubra a Teoria da Relatividade de um jeito simples, visual e divertido! Nesta edição especial do Ciência em Quadrinhos, acompanhe Albert Einstein e Lia em uma viagem pelo espaço-tempo. Entenda relatividade especial e geral, dilatação do tempo, velocidade da luz, E = mc², gravidade, buracos negros, ondas gravitacionais e GPS com explicações acessíveis e ilustrações em xilogravura. Uma aventura para aprender, questionar, imaginar e enxergar o Universo com outros olhos. 👇 Clique abaixo e leia a revista completa. Venha e descubra!",
+    icone: "",
+    cor1: "#1266c0",
+    cor2: "#092d69",
+    capa: "assets/RelatividadeRestritia.png"
   },
   {
     titulo: "RPPNs — Dona Benta e Seu Cabloco",
