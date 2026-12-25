@@ -14,8 +14,6 @@
 */
 
 const REVISTAS = [
-
-  
     {
     titulo: "Pitágoras - A aventura dos números",
     area: "matematica",
